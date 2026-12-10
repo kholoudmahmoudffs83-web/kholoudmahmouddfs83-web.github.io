@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #f4f6fb; color: #222; margin: 0; line-height: 1.9; transition: background 0.4s; }
+header { background: linear-gradient(135deg, #0f2a4d, #1a73e8); color: white; text-align: center; padding: 40px 20px; }
+.institute { font-size: 15px; font-weight: bold; }
+header h1 { font-size: 34px; margin: 10px 0; }
+.subtitle { font-size: 20px; color: #a8d8ff; font-weight: bold; }
+button { background: #0f2a4d; color: white; border: none; padding: 12px 22px; border-radius: 25px; font-size: 16px; font-weight: bold; cursor: pointer; margin: 8px; }
+button:hover { transform: scale(1.05); background: #1a73e8; }
+nav { background: white; text-align: center; padding: 12px; position: sticky; top: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+nav a { margin: 0 12px; text-decoration: none; color: #0f2a4d; font-weight: bold; }
+main { max-width: 900px; margin: auto; padding: 20px; }
+.card { background: white; padding: 25px; margin-bottom: 20px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+.card h2 { color: #0f2a4d; border-bottom: 2px solid #eee; padding-bottom: 8px; }
+.card h3 { color: #1a73e8; }
+.card img { width: 100%; border-radius: 12px; margin-top: 10px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ddd; padding: 10px; text-align: center; }
+th { background: #0f2a4d; color: white; }
+.pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 15px; }
+.pros { background: #d9ead3; padding: 15px; border-radius: 12px; }
+.cons { background: #f4cccc; padding: 15px; border-radius: 12px; }
+.chat-box { border: 2px solid #1a73e8; border-radius: 15px; padding: 15px; background: #f8fbff; }
+#chatMessages { height: 200px; overflow-y: auto; margin-bottom: 10px; }
+.bot-msg { background: #e3f2fd; padding: 10px; border-radius: 12px; margin: 5px 0; }
+.user-msg { background: #0f2a4d; color: white; padding: 10px; border-radius: 12px; margin: 5px 0; text-align: left; }
+.chat-input { display: flex; gap: 10px; }
+.chat-input input { flex: 1; padding: 12px; border-radius: 10px; border: 1px solid #ccc; font-size: 16px; }
+.quick { background: white; color: #0f2a4d; border: 1px solid #0f2a4d; font-size: 14px; padding: 8px 14px; }
+.hidden { display: none; }
+#welcomeMsg { background: white; color: #0f2a4d; padding: 12px; border-radius: 10px; font-weight: bold; max-width: 600px; margin: 12px auto; }
+footer { text-align: center; padding: 20px; color: #666; }
+body.dark { background: #1e1e2e; color: white; }
+body.dark .card, body.dark nav { background: #2a2a3d; color: white; }
+body.dark nav a { color: #a8d8ff; }
+body.dark .card h2 { color: #a8d8ff; }
+@media (max-width: 600px) { .pros-cons { grid-template-columns: 1fr; } }
